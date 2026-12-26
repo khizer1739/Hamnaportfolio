@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hamna Asif | Biotechnology</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef4f3;--ink:#10333a;--soft:#46666b;--hide:#8a4b25;--gel:#bfe3dc;--line:#c5d8d5;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0c2328;--ink:#e6f2f0;--soft:#9fbfbc;--hide:#e0a06f;--gel:#1d4a4c;--line:#254449;color-scheme:dark}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 'Source Sans 3',sans-serif}
+main,header,footer{max-width:860px;margin:auto;padding:24px}
+nav{display:flex;gap:20px;flex-wrap:wrap}a{color:var(--hide);font-weight:600}
+h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;line-height:1.15}
+h1{font-size:clamp(2.2rem,6.5vw,4rem);margin:56px 0 16px}
+h2{font-size:1.8rem;margin:56px 0 16px}h3{margin:28px 0 4px;font-size:1.2rem}
+p{max-width:68ch}.when{color:var(--soft);margin:0}
+.path{display:flex;flex-wrap:wrap;gap:8px;margin:32px 0 12px}
+.path button{flex:1;min-width:180px;padding:18px;font:600 1.05rem 'Source Sans 3',sans-serif;background:none;color:var(--ink);border:2px solid var(--line);border-radius:40px;cursor:pointer}
+.path button[aria-pressed=true]{background:var(--gel);border-color:var(--hide)}
+#story{min-height:3.5em}
+ul{padding-left:20px}
+footer{border-top:1px solid var(--line);margin-top:56px}
+</style></head><body>
+<header>
+<nav><a href="#research">Research</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<h1>Can tannery waste help heal diabetic wounds?</h1>
+<p>I’m Hamna Asif, a biotechnology student from Sialkot, seeking a fully funded MS in health or medical biotechnology.</p>
+<div class="path">
+<button aria-pressed="true" data-t="Sialkot’s leather industry leaves collagen-rich hide under-used, while collagen dressings cost PKR 3,000–8,000 each.">The problem</button>
+<button aria-pressed="false" data-t="I ran an acetic-acid extraction at home. The dilute solution did not form a hydrogel. The likely causes: weak acid, and no lab-grade reagents or characterisation methods.">The first attempt</button>
+<button aria-pressed="false" data-t="A supervisor invited me to continue under controlled conditions, and I submitted the concept to the Punjab Youth Innovation &amp; Incubation Competition 2026.">What’s next</button>
+</div>
+<p id="story" aria-live="polite">Sialkot’s leather industry leaves collagen-rich hide under-used, while collagen dressings cost PKR 3,000–8,000 each.</p>
+</header>
+<main>
+<section id="research"><h2>Research</h2>
+<h3>Bacterial culture collection internship</h3><p class="when">NIGAB, NARC, Islamabad, September 2026</p>
+<p>Sterile technique, culturing, isolation, morphological and biochemical identification, and long-term preservation under supervision.</p>
+<h3>Rete ovarii and IGF signalling in PMOS</h3><p class="when">Final-year project, manuscript awaiting publication</p>
+<p>Butt, A., Asif, H. &amp; Asif, F. <em>Could the rete ovarii shape local insulin-like growth factor signalling in polyendocrine metabolic ovarian syndrome? A testable hypothesis.</em></p>
+<h3>CIRBP and cancer therapy</h3><p class="when">Theoretical perspective, 2026, unpublished</p>
+<p>Contributed to a paper on the RNA-binding protein CIRBP and its potential relevance to cancer therapy.</p>
+<h3>Microbial biopesticides poster</h3><p class="when">GCWUS, group of four</p>
+<p>Classification, production, mode of action and limitations, with emphasis on <em>Bacillus thuringiensis</em>.</p>
+</section>
+<section id="education"><h2>Education</h2>
+<h3>BS Biotechnology</h3><p class="when">Government College Women University Sialkot, Fall 2023 to June 2027 (expected)</p>
+<p>CGPA 3.65/4.00 after six semesters. Most recent semester GPA: 3.91.</p>
+<h3>Intermediate, Pre-Medical</h3><p class="when">Nisa Girls College, Sialkot, 2021–2023</p><p>915/1100, Grade A+</p>
+<h3>Awards</h3><ul><li>Honhaar Undergraduate Scholarship, for strong university GPA</li><li>Merit Scholarship, Nisa Girls College, for 1073/1100 in Matric</li></ul>
+</section>
+<section id="skills"><h2>Skills</h2>
+<ul><li><b>Microbiology:</b> culturing, isolation, identification, preservation, Gram staining</li>
+<li><b>Molecular biology:</b> DNA extraction, PCR, gel electrophoresis (coursework and practicals)</li>
+<li><b>Bioinformatics:</b> Python, BLAST, NCBI databases, Coursera Bioinformatics Methods I (in progress)</li>
+<li><b>Languages:</b> English (IELTS Academic 7.5), Urdu (native)</li></ul>
+<h3>Seminars attended</h3>
+<ul><li>Emerging Career Opportunities in Industrial and Advanced Biotechnology</li><li>From Classroom to Career: Biology in Action</li><li>Establishment of the First Rhizobacterial Culture Collection Bank</li><li>Breast Cancer Awareness Seminar</li><li>Elimination of Cervical Cancer Through HPV Vaccine and Strengthening Routine Immunization</li><li>Oral Semaglutide: One Pill for Many Ills</li></ul>
+</section>
+</main>
+<footer id="contact"><h2>Contact</h2><p>For MS positions, scholarships and research collaboration: <a href="mailto:hamnaasif93@gmail.com">hamnaasif93@gmail.com</a></p></footer>
+<script>
+document.querySelectorAll('.path button').forEach(b=>b.onclick=()=>{
+document.querySelectorAll('.path button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+document.getElementById('story').textContent=b.dataset.t});
+</script>
+</body></html>
